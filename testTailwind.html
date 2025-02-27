@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details du Box</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-[#D2665A] to-[#FFC3AB] text-gray-900">
+    
+    <!-- Navbar -->
+    <nav>
+        <div class="container mx-auto flex items-center">
+          <!-- Logo à gauche -->
+          <a href="#" class="text-black font-bold text-lg">KOOL</a>
+          
+          <!-- Liens alignés à droite -->
+          <div class="flex space-x-6 ml-auto">
+            <a href="#" class="text-black font-semibold">Accueil</a>
+            <a href="#" class="text-black font-semibold">Menu</a>
+            <a href="#" class="text-black font-semibold">À propos</a>
+            <a href="#" class="text-black font-semibold">Localisation</a>
+            <a href="#" class="text-black font-semibold">Connexion</a>
+          </div>
+        </div>
+      </nav>
+      
+    
+    <!-- Page Content -->
+    <div class="max-w-4xl mx-auto p-6">
+        <h1 class="text-3xl font-bold text-center my-6">Details du Box</h1>
+        
+            <div class="grid md:grid-cols-2 gap-6" >
+                <img src="/public/cozypasta.jpg" alt="Cozy Pasta Box" class="rounded-lg w-full" >
+                <div>
+                    <h2 class="text-2xl font-bold">Cozy Pasta Box</h2>
+                    <p class="text-lg text-black font-semibold">TND 12.900</p>
+                    <p class="text-sm text-black-600 my-2">Cozy Pasta Box est un repas chaud et réconfortant composé de pâtes tendres, de sauces riches et d'ingrédients frais, parfait pour toute soirée douillette.</p>
+                    
+                    <div class="flex items-center my-4">
+                        <button class="px-3 py-1 bg-transparent border-2 text-black border-black rounded-xl">- 1 +</button>
+                       </div>
+                    
+                    <button class="w-full bg-transparent border-2 text-black border-black py-2 rounded-lg">AJOUTER AU PANIER</button>
+                    <button class="w-full bg-[#F2B28C] text-black py-2 rounded-lg mt-2">ACHETEZ-LE MAINTENANT</button>
+                    <div class="mt-6 border-t border-black pt-4">  <!-- Bordure noire en haut -->
+                        <div class="space-y-4">
+                            <details class="border-b border-black pb-2">  <!-- Bordure noire en bas -->
+
+                            <summary class="font-semibold flex justify-between cursor-pointer">
+                              Expédition et retours
+                              <span>▼</span>
+                            </summary>
+                            <p class="text-gray-700 mt-2">Livraison rapide sous 3 jours...</p>
+                          </details>
+                      
+                          <details class="border-b border-black pb-2">
+                            <summary class="font-semibold flex justify-between cursor-pointer">
+                              Informations nutritionnelles
+                              <span>▼</span>
+                            </summary>
+                            <p class="text-gray-700 mt-2">Calories, protéines, lipides...</p>
+                          </details>
+                      
+                          <details class="border-black pb-0">
+                            <summary class="font-semibold flex justify-between cursor-pointer">
+                              FAQs
+                              <span>▼</span>
+                            </summary>
+                            <p class="text-gray-700 mt-2">Questions fréquentes...</p>
+                          </details>
+                      
+                          <div class="flex space-x-6 mt-4 border-t border-black pt-4">  <!-- Bordure noire au-dessus des icônes -->
+                            <a href="#" class="flex items-center text-black"><span>🔗</span> Partager</a>
+                            <a href="#" class="flex items-center text-black"><span>🔖</span> Sauvegarder</a>
+                            <a href="#" class="flex items-center text-black"><span>❤️</span> Préférée</a>
+                          </div>
+                        </div>
+                      </div>
+                      
+                </div>
+            </div>
+        
+
+            <!--section ingredients-->
+
+            <div class="mt-6">
+                <!-- Ingrédients -->
+                <div class="border-b border-black pb-4">
+                    <h3 class="font-semibold text-lg mb-2">Ingrédients</h3>
+                    <div class="grid grid-cols-2 gap-2">
+                        <label class="flex items-center space-x-2">
+                            <input type="radio" name="ingredient" class="form-radio text-orange-500" checked>
+                            <span>Blanc de poulet grillé</span>
+                        </label>
+                        <label class="flex items-center space-x-2">
+                            <input type="radio" name="ingredient" class="form-radio text-orange-500">
+                            <span>Thon</span>
+                        </label>
+                        <label class="flex items-center space-x-2">
+                            <input type="radio" name="ingredient" class="form-radio text-orange-500">
+                            <span>Cheddar Cheese</span>
+                        </label>
+                        <label class="flex items-center space-x-2">
+                            <input type="radio" name="ingredient" class="form-radio text-orange-500">
+                            <span>Oeufs durs</span>
+                        </label>
+                    </div>
+                </div>
+            
+                <!-- Calories et portions -->
+                <div class="border-b border-black pb-4 mt-4">
+                    <h3 class="font-semibold text-lg mb-2">Calories et portions</h3>
+            
+                    <!-- Pâtes -->
+                    <div class="mb-2">
+                        <p class="font-medium">Pâtes</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="pates" checked>
+                                <span>100g - 130kcal</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="pates">
+                                <span>150g - 195kcal</span>
+                            </label>
+                        </div>
+                    </div>
+            
+                    <!-- Thon -->
+                    <div class="mb-2">
+                        <p class="font-medium">Thon</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="thon" class="form-radio text-orange-500" checked>
+                                <span>100g - 120kcal</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="thon" class="form-radio text-orange-500">
+                                <span>150g - 180kcal</span>
+                            </label>
+                        </div>
+                    </div>
+            
+                    <!-- Cheddar -->
+                    <div>
+                        <p class="font-medium">Cheddar</p>
+                        <div class="grid grid-cols-2 gap-2">
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="cheddar" class="form-radio text-orange-500" checked>
+                                <span>50g - 200kcal</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="cheddar" class="form-radio text-orange-500">
+                                <span>75g - 300kcal</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            
+                <!-- Bouton Enregistrer -->
+                <div class="mt-4">
+                    <button class="w-full bg-black text-white py-2 rounded-lg">
+                        ENREGISTRER LA PRÉFÉRENCE
+                    </button>
+                </div>
+            </div>
+            
+        <!-- Section Vous Aimerez Aussi -->
+        <h3 class="text-xl font-bold mt-8">Vous aimerez aussi</h3>
+        <div class="grid md:grid-cols-3 gap-4 mt-4">
+            <div>
+                <img src="/public/shantounsi.jpg" class="rounded-lg w-full">
+                <p class="text-center mt-2 font-semibold">7an Tounsi - 6.700 TND</p>
+            </div>
+            <div>
+                <img src="/public/mloukhiya.jpg" class="rounded-lg w-full">
+                <p class="text-center mt-2 font-semibold">Mloukhiya - 15.500 TND</p>
+            </div>
+            <div>
+                <img src="/public/kamouniya.jpg" class="rounded-lg w-full">
+                <p class="text-center mt-2 font-semibold">Kamouniya - 15.600 TND</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="bg-white mt-10 p-6 text-center text-gray-700">
+        <p>KOOL - La cuisine tunisienne à la maison, sans le stress de la livraison !</p>
+        <div class="flex justify-center space-x-6 mt-4">
+            <a href="#">À propos</a>
+            <a href="#">Évènements</a>
+            <a href="#">Offres</a>
+            <a href="#">Menus</a>
+            <a href="#">FAQ</a>
+        </div>
+        <p class="mt-4">Contactez-nous : Kool@email.com | +216 22 222 222</p>
+        <p class="mt-2 text-sm">© 2025 KOOL | Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
