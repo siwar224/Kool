@@ -1,29 +1,39 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
 input[type="radio"] {
-    appearance: none;
-    width: 18px;
-    height: 18px;
-    border: 2px solid black;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: white;
-  }
-  
-  input[type="radio"]:checked {
-    border-color: black;
-    background-color: white;
-  }
-  
-  input[type="radio"]:checked::before {
-    content: "";
-    width: 10px;
-    height: 10px;
-    background-color: #FFC3AB;
-    border-radius: 50%;
-    display: block;
-  }
-  
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #E8772E; /* Bordure orange */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: white; /* Fond blanc par défaut */
+  transition: all 0.3s ease;
+}
+
+input[type="radio"]:checked {
+  border-color: #E8772E; /* Bordure orange lorsqu'il est coché */
+  background-color: white; /* Fond blanc lorsqu'il est coché */
+}
+
+input[type="radio"]:checked::before {
+  content: "";
+  width: 8px; /* Petit cercle au centre */
+  height: 8px;
+  background-color: #E8772E; /* Couleur orange du point central */
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+input[type="radio"]:focus {
+  outline: none; /* Supprime l'effet de focus par défaut */
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5); /* Légère ombre autour du focus */
+}
