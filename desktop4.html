@@ -9,18 +9,24 @@
 </head>
 <body class="bg-gradient-to-b from-[#E28268] to-[#FFC3AB] text-black">
     <!-- Navbar -->
-    <nav class="flex justify-center py-4 bg-transparent">
-        <ul class="flex space-x-6">
-            <li><a href="#" class="hover:underline">Accueil</a></li>
-            <li><a href="#" class="hover:underline">Menu</a></li>
-            <li><a href="#" class="hover:underline">À propos</a></li>
-            <li><a href="#" class="hover:underline">Localisation</a></li>
-            <li><a href="#" class="hover:underline">Connexion</a></li>
-        </ul>
-    </nav>
+    <header class="flex justify-between items-center p-6 w-full max-w-3xl mx-auto">
+        <div class="flex items-center space-x-4">
+            <img src="/public/logo_kool.png" alt="KOOL Logo" class="h-12">
+            <a href="#" class="text-black font-semibold text-lg">KOOL</a>
+        </div>
+        <nav>
+            <ul class="flex space-x-8 text-lg">
+                <li><a href="#" class="hover:underline">Accueil</a></li>
+                <li><a href="#" class="hover:underline">Menu</a></li>
+                <li><a href="#" class="hover:underline">À propos</a></li>
+                <li><a href="#" class="hover:underline font-bold">Localisation</a></li>
+                <li><a href="#" class="hover:underline">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
     
     <!-- Contenu principal -->
-    <div class="max-w-3xl mx-auto bg-white bg-opacity-20 p-6 px-16 rounded-lg shadow-md mt-6">
+    <div class="max-w-2xl mx-auto bg-white bg-opacity-20 p-6 px-16 rounded-lg shadow-md mt-6">
         <h2 class="text-xl font-bold">Date de préparation</h2>
         <p class="flex items-center space-x-2"><span>📅</span> <span>20/12/2024</span></p>
         
@@ -66,17 +72,40 @@
     </div>
     
      <!-- Footer -->
-     <footer class="bg-white mt-10 p-6 text-center text-gray-700">
-        <p>KOOL - La cuisine tunisienne à la maison, sans le stress de la livraison !</p>
-        <div class="flex justify-center space-x-6 mt-4">
-            <a href="#">À propos</a>
-            <a href="#">Évènements</a>
-            <a href="#">Offres</a>
-            <a href="#">Menus</a>
-            <a href="#">FAQ</a>
+     <footer class="bg-white mt-10 p-6 text-center text-sm w-full max-w-3xl mx-auto">
+        <div class="container mx-auto grid grid-cols-4 gap-6 px-6">
+            <div>
+                <h2 class="font-bold">KOOL</h2>
+                <p>La cuisine tunisienne à la maison, sans le stress de la livraison !</p>
+            </div>
+            <div>
+                <h2 class="font-bold">Liens</h2>
+                <ul>
+                    <li><a href="#" class="hover:underline">À propos</a></li>
+                    <li><a href="#" class="hover:underline">Événements</a></li>
+                    <li><a href="#" class="hover:underline">Blogs</a></li>
+                    <li><a href="#" class="hover:underline">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="font-bold">Menu</h2>
+                <ul>
+                    <li><a href="#" class="hover:underline">Accueil</a></li>
+                    <li><a href="#" class="hover:underline">Offres</a></li>
+                    <li><a href="#" class="hover:underline">Menus</a></li>
+                    <li><a href="#" class="hover:underline">Réservation</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="font-bold">Contactez-nous</h2>
+                <p>Kool@email.com</p>
+                <p>+216 22 222 222</p>
+            </div>
         </div>
-        <p class="mt-4">Contactez-nous : Kool@email.com | +216 22 222 222</p>
-        <p class="mt-2 text-sm">© 2025 KOOL | Tous droits réservés</p>
+        <!-- Copyright centré -->
+        <div class="text-center mt-4 text-xs w-full">
+            &copy; 2025 Kool | Tous droits réservés
+        </div>
     </footer>
 </body>
 </html>
