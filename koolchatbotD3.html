@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kool Cuisine - chatbot culinaire</title>
+    <link href="output.css" rel="stylesheet" />
+  </head>
+  <body class="font-sans bg-custom-pink">
+    <!-- Navbar -->
+    <header class="p-4 md:px-8 lg:px-16">
+      <!-- Top Navigation -->
+      <nav class="flex items-center justify-between mb-8">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img
+            src="https://via.placeholder.com/40"
+            alt="KOOL Logo"
+            class="w-10 h-10 rounded-full"
+          />
+          <span class="ml-2 text-xl font-semibold text-black">KOOL</span>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <div class="items-center hidden space-x-6 md:flex">
+          <a href="#" class="font-bold text-black">Accueil</a>
+          <a href="#" class="font-bold text-black">Menu</a>
+          <a href="#" class="font-bold text-black">À propos</a>
+          <a href="#" class="font-bold text-black">Localisation</a>
+          <a href="#" class="font-bold text-black">Connexion</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button class="text-black md:hidden">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-6 h-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main class="max-w-3xl p-6 mx-auto mt-20">
+      <!-- Chat Messages -->
+      <div class="space-y-4">
+        <!-- Chatbot Message -->
+        <div class="flex items-start space-x-2">
+          <img
+            src="bot-avatar.png"
+            alt="Chatbot"
+            class="w-10 h-10 rounded-full"
+          />
+          <div class="max-w-sm p-3 rounded-lg shadow-md bg-custom-pink">
+            <p>Salut, Je suis le chat culinaire KOOL</p>
+          </div>
+        </div>
+
+        <div class="flex items-start space-x-2">
+          <img
+            src="bot-avatar.png"
+            alt="Chatbot"
+            class="w-10 h-10 rounded-full"
+          />
+          <div class="max-w-sm p-3 rounded-lg shadow-md bg-custom-pink">
+            <p>Préférez-vous un plat épicé ou doux?</p>
+          </div>
+        </div>
+
+        <!-- User Message -->
+        <div class="flex items-start justify-end space-x-2">
+          <div
+            class="bg-[#1C1B1F] text-white p-3 rounded-lg shadow-md max-w-sm"
+          >
+            <p>Je veux un plat avec du couscous</p>
+          </div>
+          <img
+            src="user-avatar.png"
+            alt="User"
+            class="w-10 h-10 rounded-full"
+          />
+        </div>
+
+        <!-- Chatbot Reply -->
+        <div class="flex items-start space-x-2">
+          <img
+            src="bot-avatar.png"
+            alt="Chatbot"
+            class="w-10 h-10 rounded-full"
+          />
+          <div class="max-w-sm p-3 rounded-lg shadow-md bg-custom-pink">
+            <p>Excellent choix! Voici ma proposition</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Message Input -->
+      <div
+        class="flex items-center p-2 mt-4 border rounded-lg shadow-md bg-custom-peach"
+      >
+        <button
+          class="p-2 text-white bg-black border border-black rounded-full"
+        >
+          +
+        </button>
+        <input
+          type="text"
+          placeholder="Écrivez votre message ici"
+          class="w-full p-2 ml-2 bg-transparent focus:outline-none"
+        />
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-6 mt-10 text-center text-gray-700 bg-white">
+      <p>
+        KOOL - La cuisine tunisienne à la maison, sans le stress de la livraison
+        !
+      </p>
+      <div class="flex justify-center mt-4 space-x-6">
+        <a href="#" class="hover:text-custom-red">À propos</a>
+        <a href="#" class="hover:text-custom-red">Évènements</a>
+        <a href="#" class="hover:text-custom-red">Offres</a>
+        <a href="#" class="hover:text-custom-red">Menus</a>
+        <a href="#" class="hover:text-custom-red">FAQ</a>
+      </div>
+      <p class="mt-4">Contactez-nous : Kool@email.com | +216 22 222 222</p>
+      <p class="mt-2 text-sm">© 2025 KOOL | Tous droits réservés</p>
+    </footer>
+  </body>
+</html>
