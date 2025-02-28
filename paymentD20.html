@@ -51,11 +51,11 @@
     </header>
 
     <main class="p-6">
+      <h2 class="mb-4 text-2xl font-semibold text-center text-black">
+        Suivez votre commande
+      </h2>
       <div class="p-6 bg-white rounded-lg shadow-lg">
-        <h2 class="text-2xl font-semibold text-[#B82132]">
-          Suivez votre commande
-        </h2>
-        <p class="mt-2 text-lg text-[#D2665A]">Ticket: service24</p>
+        <p class="mt-2 text-lg text-center text-black">Ticket: service24</p>
 
         <!-- Progress Tracker -->
         <div class="relative flex items-center justify-between mt-6">
@@ -105,31 +105,33 @@
           </div>
         </div>
 
-        <div class="mt-6 text-[#D2665A] text-lg font-medium">
+        <div class="mt-6 text-lg font-medium text-black">
           <p>Estimation d'arrivée: <span class="font-bold">20 minutes</span></p>
           <p>Total à payer: <span class="font-bold">15.900 TND</span></p>
         </div>
 
         <!-- Notifications Toggle -->
-        <div class="flex items-center mt-6 space-x-2">
-          <span class="text-[#D2665A] font-medium"
-            >Notifications en temps réel :</span
-          >
-          <label class="relative inline-flex items-center cursor-pointer">
-            <input type="checkbox" class="sr-only peer" checked />
-            <div
-              class="w-11 h-6 bg-gray-300 peer-focus:outline-none peer-checked:bg-[#E96D00] rounded-full peer peer-checked:after:translate-x-5 after:absolute after:top-1 after:left-1 after:bg-white after:border after:rounded-full after:h-4 after:w-4 after:transition-all"
-            ></div>
-          </label>
-        </div>
+        <div class="flex items-center justify-between mt-6">
+          <div class="flex items-center mt-6 space-x-2">
+            <span class="font-medium text-black"
+              >Notifications en temps réel :</span
+            >
+            <label class="relative inline-flex items-center cursor-pointer">
+              <input type="checkbox" class="sr-only peer" checked />
+              <div
+                class="w-11 h-6 bg-gray-300 peer-focus:outline-none peer-checked:bg-[#E96D00] rounded-full peer peer-checked:after:translate-x-5 after:absolute after:top-1 after:left-1 after:bg-white after:border after:rounded-full after:h-4 after:w-4 after:transition-all"
+              ></div>
+            </label>
+          </div>
 
-        <!-- More Details Button -->
-        <div class="mt-6 text-center">
-          <button
-            class="px-6 py-3 text-lg font-semibold text-white bg-black rounded-full shadow-md hover:opacity-80"
-          >
-            PLUS DE DETAILS
-          </button>
+          <!-- More Details Button -->
+          <div class="mt-6 text-center">
+            <button
+              class="px-6 py-3 text-lg font-semibold text-white bg-black rounded-full shadow-md hover:opacity-80"
+            >
+              PLUS DE DETAILS
+            </button>
+          </div>
         </div>
       </div>
     </main>
