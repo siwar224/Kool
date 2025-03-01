@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation de Commande</title>
+    <link href="output.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-[#E28268] to-[#FFC3AB] text-black">
+    <!-- Navbar -->
+    <header class="flex justify-between items-center p-6 w-full max-w-3xl mx-auto">
+        <div class="flex items-center space-x-4">
+            <img src="/public/logo_kool.png" alt="KOOL Logo" class="h-12">
+            <a href="#" class="text-black font-semibold text-lg">KOOL</a>
+        </div>
+        <nav>
+            <ul class="flex space-x-8 text-lg">
+                <li><a href="#" class="hover:underline">Accueil</a></li>
+                <li><a href="#" class="hover:underline">Menu</a></li>
+                <li><a href="#" class="hover:underline">À propos</a></li>
+                <li><a href="#" class="hover:underline font-bold">Localisation</a></li>
+                <li><a href="#" class="hover:underline">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Contenu principal -->
+    <div class="max-w-2xl mx-auto bg-white bg-opacity-20 p-6 px-16 rounded-lg shadow-md mt-6">
+        <h2 class="text-xl font-bold">Date de préparation</h2>
+        <p class="flex items-center space-x-2"><span>📅</span> <span>20/12/2024</span></p>
+        
+        <div class="mt-4 flex">
+            <div class="flex-1">
+                <h3 class="font-bold">Emballage</h3>
+                <ul class="text-sm">
+                    <li>Foodbox</li>
+                    <li>Barquette 1</li>
+                    <li>Compartiments PP micro-ondable</li>
+                    <li>Boîte ronde PP 150ml</li>
+                    <li>Couverts emballés</li>
+                    <li>Gants jetables</li>
+                </ul>
+            </div>
+            <img src="/public/cozypasta.jpg" alt="Pasta Box" class="w-72 h-52 rounded-2xl pt-2 -mt-20">
+        </div>
+        
+        <button class="block bg-[#F2B28C] text-black py-2 px-6 rounded-xl mx-auto mt-4 shadow-lg">Signaler un souci</button>
+        
+        <h3 class="font-bold mt-6">Paiement</h3>
+        <div class="mt-2 flex items-center justify-between">
+            <label class="flex items-center space-x-2">
+                <input type="radio" name="payment" checked>
+                <span>Paiement à la livraison</span>
+            </label>
+            <label class="flex items-center space-x-2 px-16">
+                <input type="radio" name="payment">
+                <span>Paiement e-dinar</span>
+            </label>
+        </div>
+        
+        
+        
+        <h3 class="font-bold mt-6">Total à payer</h3>
+        <p>Pasta Cozy:</p>
+        <p>12,900 TND</p>
+        <p>Livraison:</p>
+        <p>3 TND</p>
+        <p class="font-bold">Total: 15,900 TND</p>
+        <button class="block bg-[#F2B28C] text-black py-2 px-6 rounded-xl mx-auto mt-4 shadow-lg">Confirmer</button>
+
+    </div>
+    
+     <!-- Footer -->
+     <footer class="bg-white mt-10 p-6 text-center text-sm w-full max-w-3xl mx-auto">
+        <div class="container mx-auto grid grid-cols-4 gap-6 px-6">
+            <div>
+                <h2 class="font-bold">KOOL</h2>
+                <p>La cuisine tunisienne à la maison, sans le stress de la livraison !</p>
+            </div>
+            <div>
+                <h2 class="font-bold">Liens</h2>
+                <ul>
+                    <li><a href="#" class="hover:underline">À propos</a></li>
+                    <li><a href="#" class="hover:underline">Événements</a></li>
+                    <li><a href="#" class="hover:underline">Blogs</a></li>
+                    <li><a href="#" class="hover:underline">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="font-bold">Menu</h2>
+                <ul>
+                    <li><a href="#" class="hover:underline">Accueil</a></li>
+                    <li><a href="#" class="hover:underline">Offres</a></li>
+                    <li><a href="#" class="hover:underline">Menus</a></li>
+                    <li><a href="#" class="hover:underline">Réservation</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="font-bold">Contactez-nous</h2>
+                <p>Kool@email.com</p>
+                <p>+216 22 222 222</p>
+            </div>
+        </div>
+        <!-- Copyright centré -->
+        <div class="text-center mt-4 text-xs w-full">
+            &copy; 2025 Kool | Tous droits réservés
+        </div>
+    </footer>
+</body>
+</html>
