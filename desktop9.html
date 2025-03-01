@@ -3,14 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> A propos</title>
+    <title>Confirmation de Commande</title>
     <link href="output.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
 </head>
-<div class="bg-gradient-to-b from-[#E28268] to-[#FFC3AB] text-black">
+<body class="bg-gradient-to-b from-[#E28268] to-[#FFC3AB] text-black">
     <!-- Navbar -->
     <header class="flex justify-between items-center p-6 w-full max-w-3xl mx-auto">
         <div class="flex items-center space-x-4">
@@ -19,27 +16,149 @@
         </div>
         <nav>
             <ul class="flex space-x-8 text-lg">
-                <li><a href="index.html" class="hover:underline">Accueil</a></li>
-                <li><a href="menu.html" class="hover:underline font-bold">Menu</a></li>
+                <li><a href="#" class="hover:underline">Accueil</a></li>
+                <li><a href="#" class="hover:underline">Menu</a></li>
                 <li><a href="#" class="hover:underline">À propos</a></li>
-                <li><a href="#" class="hover:underline">Localisation</a></li>
+                <li><a href="#" class="hover:underline font-bold">Localisation</a></li>
                 <li><a href="#" class="hover:underline">Connexion</a></li>
             </ul>
         </nav>
     </header>
     
     <!-- Contenu principal -->
+    <div class="w-full max-w-3xl mx-auto p-6 my-8">
+        <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <div class="flex flex-col md:flex-row">
+                <!-- Texte à gauche -->
+                <div class="p-6 md:w-2/3">
+                    <h2 class="text-2xl font-bold mb-4">A propos</h2>
+                    <p class="text-base mb-4">
+                        Bienvenue sur Kool, votre compagnon culinaire intelligent qui vous aide à découvrir,
+                        personnaliser et commander vos plats préférés en toute simplicité !
+                    </p>
+                </div>
+                
+                <!-- Image à droite avec coins arrondis -->
+                <div class="md:w-1/3 p-4">
+                    <img src="./public/Traiteur-entreprise-emballages-.jpg.webp" alt="Chef préparant de la nourriture" class="w-full h-full object-cover rounded-lg">
+                </div>
+            </div>
+        </div>
+    </div>
 
+    <!-- Section Pourquoi choisir KOOL -->
+    <div class="w-full max-w-3xl mx-auto p-6 my-8">
+        <div class="p-6">
+            <h2 class="text-2xl font-bold text-center mb-6">Pourquoi choisir KOOL ?</h2>
+            
+            <p class="text-center mb-8">
+                Pour une expérience culinaire personnalisée et intelligente ! Grâce à nos 
+                recommandations adaptées, notre interface intuitive et notre recherche interactive, 
+                découvrez des plats adaptés à vos goûts et besoins en un instant. Simplifiez votre 
+                cuisine, explorez de nouvelles saveurs et commandez en toute simplicité !
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Carte 1: Suggestions dynamiques -->
+                <div class="bg-white rounded-lg p-4 shadow-lg">
+                    <h3 class="font-bold text-center mb-3">Suggestions dynamiques :</h3>
+                    <p class="text-center text-sm">
+                        Suggestions dynamiques basées sur l'historique et les préférences.
+                    </p>
+                </div>
+                
+                <!-- Carte 2: Recherche intelligente -->
+                <div class="bg-white rounded-lg p-4 shadow-lg">
+                    <h3 class="font-bold text-center mb-3">Recherche intelligente.</h3>
+                    <p class="text-center text-sm">
+                        Trouvez des plats en tapant un mot-clé, en utilisant la recherche vocale ou en téléchargeant une photo.
+                    </p>
+                </div>
+                
+                <!-- Carte 3: Achat d'ingrédients -->
+                <div class="bg-white rounded-lg p-4 shadow-lg">
+                    <h3 class="font-bold text-center mb-3">Achat d'ingrédients directement depuis l'application</h3>
+                    <p class="text-center text-sm">
+                        <!-- Contenu laissé vide car il n'y a pas de texte supplémentaire dans l'image -->
+                    </p>
+                </div>
+                
+                <!-- Carte 4: Chat Culinaire -->
+                <div class="bg-white rounded-lg p-4 shadow-lg">
+                    <h3 class="font-bold text-center mb-3">Chat Culinaire</h3>
+                    <p class="text-center text-sm">
+                        Un assistant interactif pour vous aider à choisir un plat selon vos préférences.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
 
+    <!-- Section Comment fonctionne KOOL -->
+    <div class="w-full max-w-3xl mx-auto p-6 my-8">
+        <div class="text-center mb-8">
+            <div class="inline-block bg-[#C52D2D] text-white font-bold py-2 px-8 rounded-full text-xl">
+                Comment fonctionne KOOL?
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Étape 1: Découvrez et explorez -->
+            <div class="bg-white rounded-lg shadow-md p-6 flex flex-col h-full">
+                <h3 class="font-bold text-center mb-4">Découvrez et explorez</h3>
+                
+                <div class="flex justify-center items-center h-32">
+                    <div class="relative">
+                        <img src="./public/step1.png" class="w-24 h-24 object-contain">
+                    </div>
+                </div>
+                
+                <div class="mt-auto">
+                <p class="text-center text-sm mt-auto">
+                    Accédez à des recommandations personnalisées basées sur vos préférences.
+                </p>
+            </div>
+            </div>
+            
+            <!-- Étape 2: Personnalisez votre expérience -->
+            <div class="bg-white rounded-lg shadow-md p-6 flex flex-col h-full">
+                <h3 class="font-bold text-center mb-4">Personnalisez votre expérience</h3>
+                
+                <div class="flex justify-center items-center h-32">
+                    <div class="relative">
+                        <img src="./public/step2.png" alt="Commande mobile" class="w-24 h-24 object-contain">
+                    </div>
+                </div>
+                
+                <div class="mt-auto">
+                <p class="text-center text-sm">
+                    Ajustez les ingrédients, obtenez des conseils culinaires et explorez des alternatives.
+                </p>
+            </div>
+            </div>
+            
+            <!-- Étape 3: Commandez en toute simplicité -->
+            <div class="bg-white rounded-lg shadow-md p-6 flex flex-col h-full">
+                <h3 class="font-bold text-center mb-4">Commandez en toute simplicité</h3>
+                
+                <div class="flex justify-center items-center h-32">
+                    <div class="relative">
+                        <img src="./public/step3.png" alt="Commande mobile" class="w-24 h-24 object-contain">
+                    </div>
+                </div>
+                
+                <div class="mt-auto">
+                <p class="text-center text-sm">
+                    Ajoutez vos plats à votre panier et choisissez vos préférences de livraison.
+                </p>
+                </div>
+            </div>
+        </div>
+    </div>
 
-
-
-
-</div>
-
-
-    <!-- Footer -->
-    <footer class="bg-white mt-10 p-6 text-center text-sm w-full max-w-3xl mx-auto">
+    
+     <!-- Footer -->
+     <footer class="bg-white mt-10 p-6 text-center text-sm w-full max-w-3xl mx-auto">
         <div class="container mx-auto grid grid-cols-4 gap-6 px-6">
             <div>
                 <h2 class="font-bold">KOOL</h2>
@@ -57,9 +176,9 @@
             <div>
                 <h2 class="font-bold">Menu</h2>
                 <ul>
-                    <li><a href="index.html" class="hover:underline">Accueil</a></li>
+                    <li><a href="#" class="hover:underline">Accueil</a></li>
                     <li><a href="#" class="hover:underline">Offres</a></li>
-                    <li><a href="menu.html" class="hover:underline">Menus</a></li>
+                    <li><a href="#" class="hover:underline">Menus</a></li>
                     <li><a href="#" class="hover:underline">Réservation</a></li>
                 </ul>
             </div>
