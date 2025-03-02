@@ -1,0 +1,64 @@
+// Variables de couleurs et tailles
+$primary-color: #000;
+$secondary-color: #E88C72;
+$hover-color: #F2B28C;
+$font-size: 18px;
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.8); // Léger fond pour l'effet visuel
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        img {
+            height: 48px;
+            border-radius: 12px;
+        }
+
+        a {
+            text-decoration: none;
+            color: $primary-color;
+            font-size: $font-size;
+            font-weight: bold;
+        }
+    }
+
+    .nav {
+        ul {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+
+            li {
+                a {
+                    text-decoration: none;
+                    color: $primary-color;
+                    font-size: $font-size;
+                    font-weight: 500;
+                    transition: color 0.3s ease;
+
+                    &:hover {
+                        color: $hover-color;
+                        text-decoration: underline;
+                    }
+                }
+
+                .active {
+                    font-weight: bold;
+                    color: $secondary-color;
+                }
+            }
+        }
+    }
+}
