@@ -6,22 +6,26 @@
     <title>KOOL - Localisation</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-gradient-to-b from-[#D2665A] to-[#FFC3AB] text-gray-900">
-    <header class="flex justify-between items-center p-6 w-full max-w-3xl mx-auto">
-        <div class="flex items-center space-x-4">
-            <img src="/public/logo_kool.png" alt="KOOL Logo" class="h-12">
-            <a href="#" class="text-black font-semibold text-lg">KOOL</a>
-        </div>
-        <nav>
-            <ul class="flex space-x-8 text-lg">
-                <li><a href="#" class="hover:underline">Accueil</a></li>
-                <li><a href="#" class="hover:underline">Menu</a></li>
-                <li><a href="#" class="hover:underline font-bold">À propos</a></li>
-                <li><a href="#" class="hover:underline">Localisation</a></li>
-                <li><a href="#" class="hover:underline">Connexion</a></li>
-            </ul>
-        </nav>
-    </header>
+<body class="font-sans bg-gradient-to-b from-[#E28268] to-[#FFC3AB] text-black flex flex-col min-h-screen pt-20">
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-white/20 backdrop-blur-md shadow-md z-50 px-4 py-4">
+    <div class="max-w-screen-xl mx-auto flex items-center">
+        <a href="#" class="flex items-center text-lg font-bold">
+            <img src="assets/images/logo.png" alt="Koool" class="h-12 w-12 rounded-full object-cover mr-3" />
+            <span class="restaurant-name">Kool</span>
+        </a>
+        <ul class="flex ml-auto space-x-6">
+            <li class="flex items-center space-x-2">
+                <i class="fa fa-search text-black"></i>
+                <a href="#home" class="text-base text-black hover:underline">Accueil</a>
+            </li>
+            <li><a href="#menu" class="text-base text-black hover:underline">Menu</a></li>
+            <li><a href="#about" class="text-base text-black hover:underline">À propos</a></li>
+            <li><a href="#localisation" class="text-base text-black hover:underline">Localisation</a></li>
+            <li><a href="#contact" class="text-base text-black hover:underline">Contact</a></li>
+        </ul>
+    </div>
+</nav>
     
     
     <main class="text-center py-16 px-6">
@@ -37,39 +41,57 @@
         </div>
     </main>
     
-    <footer class="bg-white mt-10 p-6 text-center text-sm w-full max-w-3xl mx-auto">
-        <div class="container mx-auto grid grid-cols-4 gap-6 px-6">
+    <!-- Footer -->
+    <footer class="bg-[#ffffff] py-10 px-6 mt-16">
+        <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- Section KOOL -->
             <div>
-                <h2 class="font-bold">KOOL</h2>
-                <p>La cuisine tunisienne à la maison, sans le stress de la livraison !</p>
+                <h2 class="text-lg font-bold">KOOL</h2>
+                <p class="text-sm mt-2 text-gray-700">
+                    La cuisine tunisienne à la maison, sans le stress de la livraison !
+                </p>
+                <!-- Réseaux sociaux -->
+                <div class="flex space-x-3 mt-4">
+                    <a href="#" class="bg-[#F0657C] text-white p-2 rounded-full"><i class="fa fa-facebook"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-instagram"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-twitter"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-youtube"></i></a>
+                </div>
             </div>
+    
+            <!-- Section Liens -->
             <div>
-                <h2 class="font-bold">Liens</h2>
-                <ul>
-                    <li><a href="#" class="hover:underline">À propos</a></li>
-                    <li><a href="#" class="hover:underline">Événements</a></li>
-                    <li><a href="#" class="hover:underline">Blogs</a></li>
-                    <li><a href="#" class="hover:underline">FAQ</a></li>
+                <h2 class="text-lg font-bold">Liens</h2>
+                <ul class="mt-2 space-y-1 text-sm text-gray-700">
+                    <li><a href="#">À propos</a></li>
+                    <li><a href="#">Événements</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="#">FAQ</a></li>
                 </ul>
             </div>
+    
+            <!-- Section Menu -->
             <div>
-                <h2 class="font-bold">Menu</h2>
-                <ul>
-                    <li><a href="#" class="hover:underline">Accueil</a></li>
-                    <li><a href="#" class="hover:underline">Offres</a></li>
-                    <li><a href="#" class="hover:underline">Menus</a></li>
-                    <li><a href="#" class="hover:underline">Réservation</a></li>
+                <h2 class="text-lg font-bold">Menu</h2>
+                <ul class="mt-2 space-y-1 text-sm text-gray-700">
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Offres</a></li>
+                    <li><a href="#">Menus</a></li>
+                    <li><a href="#">Réservation</a></li>
                 </ul>
             </div>
+    
+            <!-- Section Contact -->
             <div>
-                <h2 class="font-bold">Contactez-nous</h2>
-                <p>Kool@email.com</p>
-                <p>+216 22 222 222</p>
+                <h2 class="text-lg font-bold">Contactez-nous</h2>
+                <p class="text-sm mt-2 text-gray-700">Kool@email.com</p>
+                <p class="text-sm text-gray-700">+216 22 222 222</p>
             </div>
         </div>
-        <!-- Copyright centré -->
-        <div class="text-center mt-4 text-xs w-full">
-            &copy; 2025 Kool | Tous droits réservés
+    
+        <!-- Copyright -->
+        <div class="mt-8 text-center text-gray-700 text-sm border-t border-gray-300 pt-4">
+            Copyright © 2025 Kool | Tous droits réservés
         </div>
     </footer>
 </body>
