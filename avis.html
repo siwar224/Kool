@@ -37,48 +37,55 @@
     </nav>
 
     <!-- Conteneur principal centré -->
-    <div class="flex items-center justify-center flex-grow">
-        <div class="bg-white p-8 rounded-2xl shadow-lg max-w-lg w-full">
-            <h2 class="text-2xl font-bold text-center mb-6">Ajouter mon avis sur la boîte</h2>
-            <form>
-                <div class="mb-4">
-                    <label class="block font-semibold">Nom</label>
-                    <input type="text" class="w-full p-3 border rounded-md" placeholder="Entrez votre nom">
+<div class="flex items-center justify-center flex-grow mt-24 mb-24 min-h-[calc(100vh-8rem)]">
+    <div class="p-8 rounded-2xl shadow-lg max-w-lg w-full">
+        <h2 class="text-2xl font-bold text-center mb-6">Ajouter mon avis sur la boîte</h2>
+        <form>
+            <div class="mb-4">
+                <label class="block font-semibold">Nom</label>
+                <input type="text" class="w-full p-3 border rounded-md bg-white" placeholder="Entrez votre nom">
+            </div>
+            <div class="mb-4">
+                <label class="block font-semibold">Prénom</label>
+                <input type="text" class="w-full p-3 border rounded-md bg-white" placeholder="Entrez votre prénom">
+            </div>
+            <div class="mb-4">
+                <label class="block font-semibold">Catégorie</label>
+                <select class="w-full p-3 border rounded-md bg-white">
+                    <option>Catégorie</option>
+                </select>
+            </div>
+            <div class="mb-4">
+                <label class="block font-semibold">Télécharger une photo</label>
+                <div class="flex items-center space-x-2">
+                    <input type="file" class="w-full p-2 border rounded-md bg-white">
+                    <button class="px-4 py-2 bg-gradient-to-r from-[#F2B28C] to-[#F6DED8] text-black font-semibold rounded-full shadow-lg hover:opacity-80 transition-all">
+                        Télécharger
+                    </button>
                 </div>
-                <div class="mb-4">
-                    <label class="block font-semibold">Prénom</label>
-                    <input type="text" class="w-full p-3 border rounded-md" placeholder="Entrez votre prénom">
+            </div>
+            <div class="mb-4">
+                <label class="block font-semibold">Note</label>
+                <div class="flex space-x-1 text-xl">
+                    <span>⭐</span> <span>⭐</span> <span>⭐</span> <span>⭐</span> <span>⭐</span>
                 </div>
-                <div class="mb-4">
-                    <label class="block font-semibold">Catégorie</label>
-                    <select class="w-full p-3 border rounded-md">
-                        <option>Catégorie</option>
-                    </select>
-                </div>
-                <div class="mb-4">
-                    <label class="block font-semibold">Télécharger une photo</label>
-                    <div class="flex items-center space-x-2">
-                        <input type="file" class="w-full p-2 border rounded-md">
-                        <button class="px-4 py-2 bg-gradient-to-r from-[#EFA495] to-[#D66D58] text-white rounded-md">Télécharger</button>
-                    </div>
-                </div>
-                <div class="mb-4">
-                    <label class="block font-semibold">Note</label>
-                    <div class="flex space-x-1 text-xl">
-                        <span>⭐</span> <span>⭐</span> <span>⭐</span> <span>⭐</span> <span>⭐</span>
-                    </div>
-                </div>
-                <div class="mb-4">
-                    <label class="block font-semibold">Avis sur la Boîte</label>
-                    <textarea class="w-full p-3 border rounded-md" rows="3"></textarea>
-                </div>
-                <div class="flex justify-between">
-                    <button class="px-6 py-2 bg-gradient-to-r from-[#EFA495] to-[#D66D58] text-white rounded-md">Annuler</button>
-                    <button class="px-6 py-2 bg-gradient-to-r from-[#D66D58] to-[#EFA495] text-white rounded-md">Enregistrer</button>
-                </div>
-            </form>
-        </div>
+            </div>
+            <div class="mb-4">
+                <label class="block font-semibold">Avis sur la Boîte</label>
+                <textarea class="w-full p-3 border rounded-md bg-white" rows="3"></textarea>
+            </div>
+            <div class="flex justify-between">
+                <button class="px-6 py-3 bg-gradient-to-r from-[#F2B28C] to-[#F6DED8] text-black font-semibold rounded-full shadow-lg hover:opacity-80 transition-all">
+                    Annuler
+                </button>
+                <button class="px-6 py-3 bg-gradient-to-r from-[#F2B28C] to-[#F6DED8] text-black font-semibold rounded-full shadow-lg hover:opacity-80 transition-all">
+                    Enregistrer
+                </button>
+            </div>
+        </form>
     </div>
+</div>
+
 
     <!-- Footer -->
     <footer class="bg-white bg-opacity-60 py-10 px-6 rounded-2xl shadow-lg">

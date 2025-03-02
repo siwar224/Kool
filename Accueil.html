@@ -91,24 +91,66 @@
     <div class="grid grid-cols-4 gap-4">
         <!-- Sidebar -->
         <div class="col-span-1 bg-white p-4 rounded-lg shadow">
-            <input type="checkbox" id="category-toggle" class="peer hidden" />
-            <label for="category-toggle" class="flex items-center cursor-pointer">
-                <span class="font-semibold mr-2">Catégorie</span>
-                <svg class="w-4 h-4 transform transition-transform duration-300 ease-in-out peer-checked:rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                </svg>
-            </label>
-          
-            <div class="space-y-4 pl-4 peer-checked:block">
-                <!-- Category -->
-                <ul class="space-y-2">
+            <!-- Catégorie (Toujours ouvert) -->
+            <div class="border-t border-gray-300 pt-3">
+                <h3 class="font-semibold mb-2">Catégorie</h3>
+                <ul class="space-y-2 pl-4">
                     <li><input type="checkbox" checked class="mr-2"> Plats Couscous</li>
                     <li><input type="checkbox" class="mr-2"> Viande & Poisson</li>
                     <li><input type="checkbox" class="mr-2"> Légumes & Fèves</li>
                     <li><input type="checkbox" class="mr-2"> Méchoui</li>
+                    <li><input type="checkbox" class="mr-2"> Fruits de Mer</li>
+                    <li><input type="checkbox" class="mr-2"> Salade tunisienne</li>
+                    <li><input type="checkbox" class="mr-2"> Pâtisseries Tunisienne</li>
+                    <li><input type="checkbox" class="mr-2"> Soupe</li>
+                    <li><input type="checkbox" class="mr-2"> Souhour</li>
+                    <li><input type="checkbox" class="mr-2"> Spéciales Aïd</li>
                 </ul>
             </div>
+        
+            <!-- Type de Repas (Repliable) -->
+            <div class="border-t border-gray-300 pt-3">
+                <input type="checkbox" id="category-toggle-1" class="peer hidden" />
+                <label for="category-toggle-1" class="flex items-center cursor-pointer">
+                    <span class="font-semibold mr-2">Type de Repas</span>
+                    <svg class="w-4 h-4 transform transition-transform duration-300 ease-in-out peer-checked:rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </label>
+                <div class="hidden peer-checked:block pl-4">
+                    <p>Contenu Type de Repas...</p>
+                </div>
+            </div>
+        
+            <!-- Humeur & Occasion (Repliable) -->
+            <div class="border-t border-gray-300 pt-3">
+                <input type="checkbox" id="category-toggle-2" class="peer hidden" />
+                <label for="category-toggle-2" class="flex items-center cursor-pointer">
+                    <span class="font-semibold mr-2">Humeur & Occasion</span>
+                    <svg class="w-4 h-4 transform transition-transform duration-300 ease-in-out peer-checked:rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </label>
+                <div class="hidden peer-checked:block pl-4">
+                    <p>Contenu Humeur & Occasion...</p>
+                </div>
+            </div>
+        
+            <!-- Cuisine & Origine (Repliable) -->
+            <div class="border-t border-gray-300 pt-3">
+                <input type="checkbox" id="category-toggle-3" class="peer hidden" />
+                <label for="category-toggle-3" class="flex items-center cursor-pointer">
+                    <span class="font-semibold mr-2">Cuisine & Origine</span>
+                    <svg class="w-4 h-4 transform transition-transform duration-300 ease-in-out peer-checked:rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </label>
+                <div class="hidden peer-checked:block pl-4">
+                    <p>Contenu Cuisine & Origine...</p>
+                </div>
+            </div>
         </div>
+        
         
         <!-- Main Content -->
         <div class="col-span-3">
@@ -119,33 +161,52 @@
                     <option>Nom</option>
                 </select>
             </div>
-
             <div class="grid grid-cols-3 gap-6">
                 <div class="bg-white p-3 rounded-lg shadow">
-                    <img src="assets/images/couscousviande1.jpg" alt="Couscous à viande" class="rounded-lg">
-                    <p class="mt-2 font-semibold">Couscous à viande</p>
+                    <img src="assets/images/couscousviande1.jpg" alt="Couscous à viande" class="rounded-lg object-cover w-full h-40">
+                    <p class="mt-2 font-semibold flex justify-between">
+                        <span>Couscous à viande</span>
+                        <span>9.800 TND</span>
+                    </p>
                 </div>
                 <div class="bg-white p-3 rounded-lg shadow">
-                    <img src="assets/images/couscous poulet.jpg" alt="Shantounsi" class="rounded-lg">
-                    <p class="mt-2 font-semibold">Couscous au poulet 9.800 TND</p>
+                    <img src="assets/images/couscous poulet.jpg" alt="Couscous au poulet" class="rounded-lg object-cover w-full h-40">
+                    <p class="mt-2 font-semibold flex justify-between">
+                        <span>Couscous au poulet</span>
+                        <span>12.500 TND</span>
+                    </p>
                 </div>
                 <div class="bg-white p-3 rounded-lg shadow">
-                    <img src="assets/images/couscouspoisson.jpg" alt="Mloukhia" class="rounded-lg">
-                    <p class="mt-2 font-semibold">Couscous au poisson</p>
+                    <img src="assets/images/couscouspoisson.jpg" alt="Couscous au poisson" class="rounded-lg object-cover w-full h-40">
+                    <p class="mt-2 font-semibold flex justify-between">
+                        <span>Couscous au poisson</span>
+                        <span>7.900 TND</span>
+                    </p>
                 </div>
                 <div class="bg-white p-3 rounded-lg shadow">
-                    <img src="assets/images/koskbi osben.jpg" alt="Couscous à viande" class="rounded-lg">
-                    <p class="mt-2 font-semibold">Le couscous au osben</p>
+                    <img src="assets/images/koskbi osben.jpg" alt="Couscous au osben" class="rounded-lg object-cover w-full h-40">
+                    <p class="mt-2 font-semibold flex justify-between">
+                        <span>Le couscous au osben</span>
+                        <span>8.800 TND</span>
+                    </p>
                 </div>
                 <div class="bg-white p-3 rounded-lg shadow">
-                    <img src="assets/images/couscous poulet.jpg" alt="Shantounsi" class="rounded-lg">
-                    <p class="mt-2 font-semibold">Couscous aux légumes</p>
+                    <img src="assets/images/couscous poulet.jpg" alt="Couscous aux légumes" class="rounded-lg object-cover w-full h-40">
+                    <p class="mt-2 font-semibold flex justify-between">
+                        <span>Couscous aux légumes</span>
+                        <span>7.500 TND</span>
+                    </p>
                 </div>
                 <div class="bg-white p-3 rounded-lg shadow">
-                    <img src="assets/images/karnit.jpg" alt="Mloukhia" class="rounded-lg">
-                    <p class="mt-2 font-semibold">Couscous au poulpe</p>
+                    <img src="assets/images/karnit.jpg" alt="Couscous au poulpe" class="rounded-lg object-cover w-full h-40">
+                    <p class="mt-2 font-semibold flex justify-between">
+                        <span>Couscous au poulpe</span>
+                        <span>19.900 TND</span>
+                    </p>
                 </div>
             </div>
+            
+            
         </div>
     </div>
 </div>
@@ -331,60 +392,59 @@
     </div>
 </div>
 
-   <!-- Footer -->
-<footer class="bg-white bg-opacity-60 py-10 px-6 rounded-2xl shadow-lg">
-    <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
-        <!-- Section KOOL -->
-        <div>
-            <h2 class="text-lg font-bold">KOOL</h2>
-            <p class="text-sm mt-2 text-gray-700">
-                La cuisine tunisienne à la maison, sans le stress de la livraison !
-            </p>
-            <!-- Réseaux sociaux -->
-            <div class="flex space-x-3 mt-4">
-                <a href="#" class="bg-[#F0657C] text-white p-2 rounded-full"><i class="fa fa-facebook"></i></a>
-                <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-instagram"></i></a>
-                <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-twitter"></i></a>
-                <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-youtube"></i></a>
+    <!-- Footer -->
+    <footer class="bg-[#ffffff] py-10 px-6">
+        <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- Section KOOL -->
+            <div>
+                <h2 class="text-lg font-bold">KOOL</h2>
+                <p class="text-sm mt-2 text-gray-700">
+                    La cuisine tunisienne à la maison, sans le stress de la livraison !
+                </p>
+                <!-- Réseaux sociaux -->
+                <div class="flex space-x-3 mt-4">
+                    <a href="#" class="bg-[#F0657C] text-white p-2 rounded-full"><i class="fa fa-facebook"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-instagram"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-twitter"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+    
+            <!-- Section Liens -->
+            <div>
+                <h2 class="text-lg font-bold">Liens</h2>
+                <ul class="mt-2 space-y-1 text-sm text-gray-700">
+                    <li><a href="#">À propos</a></li>
+                    <li><a href="#">Événements</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+    
+            <!-- Section Menu -->
+            <div>
+                <h2 class="text-lg font-bold">Menu</h2>
+                <ul class="mt-2 space-y-1 text-sm text-gray-700">
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Offres</a></li>
+                    <li><a href="#">Menus</a></li>
+                    <li><a href="#">Réservation</a></li>
+                </ul>
+            </div>
+    
+            <!-- Section Contact -->
+            <div>
+                <h2 class="text-lg font-bold">Contactez-nous</h2>
+                <p class="text-sm mt-2 text-gray-700">Kool@email.com</p>
+                <p class="text-sm text-gray-700">+216 22 222 222</p>
             </div>
         </div>
-
-        <!-- Section Liens -->
-        <div>
-            <h2 class="text-lg font-bold">Liens</h2>
-            <ul class="mt-2 space-y-1 text-sm text-gray-700">
-                <li><a href="#">À propos</a></li>
-                <li><a href="#">Événements</a></li>
-                <li><a href="#">Blogs</a></li>
-                <li><a href="#">FAQ</a></li>
-            </ul>
+    
+        <!-- Copyright -->
+        <div class="mt-8 text-center text-gray-700 text-sm border-t border-gray-300 pt-4">
+            Copyright © 2025 Kool | Tous droits réservés
         </div>
-
-        <!-- Section Menu -->
-        <div>
-            <h2 class="text-lg font-bold">Menu</h2>
-            <ul class="mt-2 space-y-1 text-sm text-gray-700">
-                <li><a href="#">Accueil</a></li>
-                <li><a href="#">Offres</a></li>
-                <li><a href="#">Menus</a></li>
-                <li><a href="#">Réservation</a></li>
-            </ul>
-        </div>
-
-        <!-- Section Contact -->
-        <div>
-            <h2 class="text-lg font-bold">Contactez-nous</h2>
-            <p class="text-sm mt-2 text-gray-700">Kool@email.com</p>
-            <p class="text-sm text-gray-700">+216 22 222 222</p>
-        </div>
-    </div>
-
-    <!-- Copyright -->
-    <div class="mt-8 text-center text-gray-700 text-sm border-t border-gray-300 pt-4">
-        Copyright © 2025 Kool | Tous droits réservés
-    </div>
-</footer>
-
+    </footer>
     
 </body>
 </html>
