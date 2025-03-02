@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page épurée</title>
+    <link href="output.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/YOUR_KIT_CODE.js" crossorigin="anonymous"></script>
+
+    <script>
+        function toggleSearchBar() {
+            const searchBar = document.getElementById("searchBar");
+            searchBar.classList.toggle("hidden");
+        }
+    </script>
+</head>
+<body class="font-sans bg-gradient-to-b from-[#E28268] to-[#FFC3AB] text-black flex flex-col min-h-screen pt-20">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full bg-white/20 backdrop-blur-md shadow-md z-50 px-4 py-4">
+        <div class="max-w-screen-xl mx-auto flex items-center">
+            <a href="#" class="flex items-center text-lg font-bold">
+                <img src="assets/images/logo.png" alt="Koool" class="h-12 w-12 rounded-full object-cover mr-3" />
+                <span class="restaurant-name">Kool</span>
+            </a>
+            <ul class="flex ml-auto space-x-6">
+                <li><a href="#home" class="text-base text-black hover:underline">Accueil</a></li>
+                <li><a href="#menu" class="text-base text-black hover:underline">Menu</a></li>
+                <li><a href="#about" class="text-base text-black hover:underline">À propos</a></li>
+                <li><a href="#localisation" class="text-base text-black hover:underline">Localisation</a></li>
+                <li><a href="#contact" class="text-base text-black hover:underline">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Conteneur principal centré -->
+    <div class="flex items-center justify-center flex-grow">
+        <div class="bg-white p-8 rounded-2xl shadow-lg max-w-lg w-full">
+            <h2 class="text-2xl font-bold text-center mb-6">Ajouter mon avis sur la boîte</h2>
+            <form>
+                <div class="mb-4">
+                    <label class="block font-semibold">Nom</label>
+                    <input type="text" class="w-full p-3 border rounded-md" placeholder="Entrez votre nom">
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold">Prénom</label>
+                    <input type="text" class="w-full p-3 border rounded-md" placeholder="Entrez votre prénom">
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold">Catégorie</label>
+                    <select class="w-full p-3 border rounded-md">
+                        <option>Catégorie</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold">Télécharger une photo</label>
+                    <div class="flex items-center space-x-2">
+                        <input type="file" class="w-full p-2 border rounded-md">
+                        <button class="px-4 py-2 bg-gradient-to-r from-[#EFA495] to-[#D66D58] text-white rounded-md">Télécharger</button>
+                    </div>
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold">Note</label>
+                    <div class="flex space-x-1 text-xl">
+                        <span>⭐</span> <span>⭐</span> <span>⭐</span> <span>⭐</span> <span>⭐</span>
+                    </div>
+                </div>
+                <div class="mb-4">
+                    <label class="block font-semibold">Avis sur la Boîte</label>
+                    <textarea class="w-full p-3 border rounded-md" rows="3"></textarea>
+                </div>
+                <div class="flex justify-between">
+                    <button class="px-6 py-2 bg-gradient-to-r from-[#EFA495] to-[#D66D58] text-white rounded-md">Annuler</button>
+                    <button class="px-6 py-2 bg-gradient-to-r from-[#D66D58] to-[#EFA495] text-white rounded-md">Enregistrer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white bg-opacity-60 py-10 px-6 rounded-2xl shadow-lg">
+        <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h2 class="text-lg font-bold">KOOL</h2>
+                <p class="text-sm mt-2 text-gray-700">
+                    La cuisine tunisienne à la maison, sans le stress de la livraison !
+                </p>
+                <div class="flex space-x-3 mt-4">
+                    <a href="#" class="bg-[#F0657C] text-white p-2 rounded-full"><i class="fa fa-facebook"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-instagram"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-twitter"></i></a>
+                    <a href="#" class="bg-[#C7E6D9] text-black p-2 rounded-full"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-lg font-bold">Liens</h2>
+                <ul class="mt-2 space-y-1 text-sm text-gray-700">
+                    <li><a href="#">À propos</a></li>
+                    <li><a href="#">Événements</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2 class="text-lg font-bold">Menu</h2>
+                <ul class="mt-2 space-y-1 text-sm text-gray-700">
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Offres</a></li>
+                    <li><a href="#">Menus</a></li>
+                    <li><a href="#">Réservation</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2 class="text-lg font-bold">Contactez-nous</h2>
+                <p class="text-sm mt-2 text-gray-700">Kool@email.com</p>
+                <p class="text-sm text-gray-700">+216 22 222 222</p>
+            </div>
+        </div>
+
+        <div class="mt-8 text-center text-gray-700 text-sm border-t border-gray-300 pt-4">
+            Copyright © 2025 Kool | Tous droits réservés
+        </div>
+    </footer>
+
+</body>
+</html>
