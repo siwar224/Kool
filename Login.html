@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center h-screen" style="background-image: url('bg.jpg');">
+    <!-- Header -->
+    <header class="flex justify-between items-center pt-4 pl-40 pr-40 bg-transparent absolute top-0 left-0 w-full px-10">
+        <div class="flex items-center">
+            <img src="logo.png" alt="Logo" class="w-20 h-20 mr-2">
+            <span class="text-white text-lg font-bold">KOOL</span>
+        </div>
+        <nav class="space-x-6 text-white">
+            <a href="#" class="hover:underline">Accueil</a>
+            <a href="#" class="hover:underline">Menu</a>
+            <a href="#" class="hover:underline">À propos</a>
+            <a href="#" class="hover:underline">Localisation</a>
+            <a href="#" class="underline font-bold">Connexion</a>
+        </nav>
+    </header>
+    
+    <div class="flex justify-center items-center h-full px-10">
+        <div class="bg-white bg-opacity-70 p-8 rounded-2xl shadow-lg w-96">
+            <h2 class="text-2xl font-bold text-center mb-6">Se connecter</h2>
+            
+            <form>
+                <label class="block text-gray-700">Nom d’utilisateur ou email</label>
+                <input type="text" class="w-full px-4 py-2 border rounded-full focus:outline-none focus:ring-2 focus:ring-orange-400 mb-4" placeholder="Entrez votre email">
+                
+                <label class="block text-gray-700">Mot de passe</label>
+                <input type="password" class="w-full px-4 py-2 border rounded-full focus:outline-none focus:ring-2 focus:ring-orange-400 mb-2" placeholder="Entrez votre mot de passe">
+                
+                <a href="#" class="text-sm text-orange-600 hover:underline block text-right mb-4">Mot de passe oublié ?</a>
+                
+                <button class="w-full bg-orange-500 text-white py-2 rounded-full hover:bg-orange-600">Connecter</button>
+            </form>
+            
+            <div class="flex items-center justify-center mt-4">
+                <button class="w-full flex justify-center items-center bg-white border px-4 py-2 rounded-full shadow-sm hover:bg-gray-100">
+                    <img src="google-icon.png" alt="Google" class="w-5 h-5 mr-2">
+                    Sign in
+                </button>
+            </div>
+            
+            <p class="text-center mt-4 text-sm">Créer un compte</p>
+        </div>
+    </div>
+</body>
+</html>
