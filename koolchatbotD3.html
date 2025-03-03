@@ -16,82 +16,89 @@
             <span class="restaurant-name">Kool</span>
         </a>
         <ul class="flex ml-auto space-x-6">
-            <li class="flex items-center space-x-2">
-                <i class="fa fa-search text-black"></i>
-                <a href="#home" class="text-base text-black hover:underline">Accueil</a>
-            </li>
-            <li><a href="#menu" class="text-base text-black hover:underline">Menu</a></li>
-            <li><a href="#about" class="text-base text-black hover:underline">À propos</a></li>
-            <li><a href="#localisation" class="text-base text-black hover:underline">Localisation</a></li>
-            <li><a href="#contact" class="text-base text-black hover:underline">Contact</a></li>
+          <li class="flex items-center space-x-2">
+            <i class="fa fa-search text-black"></i>
+            <a href="Accueil.html" class="text-base text-black hover:underline">Accueil</a>
+        </li>
+        <li><a href="desktop6.html" class="text-base text-black hover:underline">Menu</a></li>
+        <li><a href="desktop9.html" class="text-base text-black hover:underline">À propos</a></li>
+        <li><a href="#bottom" class="text-base text-black hover:underline">Localisation</a></li>
+        <li><a href="#bottom" class="text-base text-black hover:underline">Contact</a></li>
         </ul>
     </div>
 </nav>
 
-    <main class="max-w-3xl p-6 mx-auto mt-20">
+    <main class="w-full max-w-3xl mx-auto p-6 my-8">
       <!-- Banner -->
       <div
-        class="p-2 mb-10 text-center rounded-lg shadow-md"
-        style="background-color: #f2b28c"
-      >
-        <h2 class="text-xl font-semibold text-black">Parler avec KOOL</h2>
-      </div>
+      class="p-4 mb-8 text-center rounded-2xl shadow-lg"
+      style="background-color: #f2b28c"
+    >
+      <h2 class="text-lg font-medium text-black text-opacity-40">Parler avec KOOL</h2>
+    </div>
 
       <!-- Chat Messages -->
-      <div class="mt-10 mb-10 space-y-4">
+      <div class="mt-10 mb-16 space-y-6">
         <!-- Chatbot Message -->
-        <div class="flex items-start space-x-2">
-          <img
-            src="./public/chatbotb.png"
-            alt="Chatbot"
-            class="w-10 h-10 rounded-full"
-          />
+        <div class="flex items-start space-x-3">
+          <div class="flex-shrink-0">
+            <img
+              src="./public/chatbotb.png"
+              alt="Chatbot"
+              class="w-12 h-12 rounded-full"
+            />
+          </div>
           <div
-            class="max-w-sm p-3 rounded-lg shadow-md"
+            class="max-w-xs p-4 rounded-2xl"
             style="background-color: #f6ded8"
           >
             <p>Salut, Je suis le chat culinaire KOOL</p>
           </div>
         </div>
 
-        <div class="flex items-start space-x-2">
-          <img
-            src="./public/chatbotb.png"
-            alt="Chatbot"
-            class="w-10 h-10 rounded-full"
-          />
+        <div class="flex items-start space-x-3">
+          <div class="flex-shrink-0">
+            <img
+              src="./public/chatbotb.png"
+              alt="Chatbot"
+              class="w-12 h-12 rounded-full"
+            />
+          </div>
           <div
-            class="max-w-sm p-3 rounded-lg shadow-md"
+            class="max-w-xs p-4 rounded-2xl"
             style="background-color: #f6ded8"
           >
-            <p>Préférez-vous un plat épicé ou doux?</p>
+            <p>Préférer-vous un plat épicé ou doux?</p>
           </div>
         </div>
 
         <!-- User Message -->
-        <div class="flex items-start justify-end space-x-2">
+        <div class="flex items-start justify-end space-x-3">
           <div
-            class="max-w-sm p-3 rounded-lg shadow-md"
-            style="background-color: #f6ded8"
+            class="max-w-xs p-4 rounded-2xl bg-black text-white"
           >
             <p>Je veux un plat avec du couscous</p>
           </div>
-          <img
-            src="./public/userb.jpg"
-            alt="User"
-            class="w-10 h-10 rounded-full"
-          />
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 rounded-full bg-black flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 text-white">
+                <path fill-rule="evenodd" d="M7.5 6a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM3.751 20.105a8.25 8.25 0 0116.498 0 .75.75 0 01-.437.695A18.683 18.683 0 0112 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 01-.437-.695z" clip-rule="evenodd" />
+              </svg>
+            </div>
+          </div>
         </div>
 
         <!-- Chatbot Reply -->
-        <div class="flex items-start space-x-2">
-          <img
-            src="./public/chatbotb.png"
-            alt="Chatbot"
-            class="w-10 h-10 rounded-full"
-          />
+        <div class="flex items-start space-x-3">
+          <div class="flex-shrink-0">
+            <img
+              src="./public/chatbotb.png"
+              alt="Chatbot"
+              class="w-12 h-12 rounded-full"
+            />
+          </div>
           <div
-            class="max-w-sm p-3 rounded-lg shadow-md"
+            class="max-w-xs p-4 rounded-2xl"
             style="background-color: #f6ded8"
           >
             <p>Excellent choix! Voici ma proposition</p>
@@ -101,11 +108,11 @@
 
       <!-- Message Input -->
       <div
-        class="flex items-center p-2 mt-4 border rounded-lg shadow-md"
+        class="flex items-center p-2 mt-4  rounded-lg shadow-lg"
         style="background-color: #f2b28c"
       >
         <button
-          class="p-2 text-white bg-black border border-black rounded-full"
+          class="p-2 text-black  border border-black rounded-full"
         >
           +
         </button>
@@ -118,7 +125,7 @@
     </main>
 
    <!-- Footer -->
-   <footer class="bg-[#ffffff] py-10 px-6 mt-16">
+   <footer id="bottom" class="bg-[#ffffff] py-10 px-6 mt-16">
     <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
         <!-- Section KOOL -->
         <div>
@@ -137,25 +144,25 @@
 
         <!-- Section Liens -->
         <div>
-            <h2 class="text-lg font-bold">Liens</h2>
-            <ul class="mt-2 space-y-1 text-sm text-gray-700">
-                <li><a href="#">À propos</a></li>
-                <li><a href="#">Événements</a></li>
-                <li><a href="#">Blogs</a></li>
-                <li><a href="#">FAQ</a></li>
-            </ul>
-        </div>
+          <h2 class="text-lg font-bold">Liens</h2>
+          <ul class="mt-2 space-y-1 text-sm text-gray-700">
+              <li><a href="desktop9.html">À propos</a></li>
+              <li><a href="#">Événements</a></li>
+              <li><a href="#">Blogs</a></li>
+              <li><a href="#">FAQ</a></li>
+          </ul>
+      </div>
 
-        <!-- Section Menu -->
-        <div>
-            <h2 class="text-lg font-bold">Menu</h2>
-            <ul class="mt-2 space-y-1 text-sm text-gray-700">
-                <li><a href="#">Accueil</a></li>
-                <li><a href="#">Offres</a></li>
-                <li><a href="#">Menus</a></li>
-                <li><a href="#">Réservation</a></li>
-            </ul>
-        </div>
+      <!-- Section Menu -->
+      <div>
+          <h2 class="text-lg font-bold">Menu</h2>
+          <ul class="mt-2 space-y-1 text-sm text-gray-700">
+              <li><a href="Accueil.html">Accueil</a></li>
+              <li><a href="#">Offres</a></li>
+              <li><a href="desktop6.html">Menus</a></li>
+              <li><a href="desktop20.html">Réservation</a></li>
+          </ul>
+      </div>
 
         <!-- Section Contact -->
         <div>

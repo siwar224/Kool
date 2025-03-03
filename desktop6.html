@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu - KOOL</title>
+    <title>Menu</title>
     <link href="output.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome -->
@@ -21,23 +21,20 @@
             <ul class="flex ml-auto space-x-6">
                 <li class="flex items-center space-x-2">
                     <i class="fa fa-search text-black"></i>
-                    <a href="#home" class="text-base text-black hover:underline">Accueil</a>
+                    <a href="Accueil.html" class="text-base text-black hover:underline">Accueil</a>
                 </li>
-                <li><a href="#menu" class="text-base text-black hover:underline">Menu</a></li>
-                <li><a href="#about" class="text-base text-black hover:underline">À propos</a></li>
-                <li><a href="#localisation" class="text-base text-black hover:underline">Localisation</a></li>
-                <li><a href="#contact" class="text-base text-black hover:underline">Contact</a></li>
+                <li><a href="desktop6.html" class="text-base text-black hover:underline">Menu</a></li>
+                <li><a href="desktop9.html" class="text-base text-black hover:underline">À propos</a></li>
+                <li><a href="#bottom" class="text-base text-black hover:underline">Localisation</a></li>
+                <li><a href="#bottom" class="text-base text-black hover:underline">Contact</a></li>
             </ul>
         </div>
     </nav>
-    
-    <!-- Contenu principal -->
 
-    <!-- Hero Section -->
 <div class="max-w-3xl mx-auto">
 
     <div class="flex flex-col lg:flex-row justify-between items-start mt-8 p-6 bg-white bg-opacity-20 rounded-lg">
-        <!-- Left Section -->
+   
         <div class="mb-6 lg:mb-0">
             <h1 class="text-3xl md:text-4xl font-bold text-black mb-4">CORDON BLEU</h1>
             
@@ -86,7 +83,7 @@
     <div class="flex justify-between items-center mb-6">
         <h2 class="text-2xl font-bold text-black">Les offres de KOOL</h2>
 
-        <!-- Navigation Arrows -->
+        
         <div class="flex space-x-2">
             <button class="bg-white border border-gray-300 rounded-full w-8 h-8 flex items-center justify-center">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -102,26 +99,28 @@
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Card 1 -->
+    
         <div class="bg-white rounded-lg overflow-hidden relative h-[242px] flex flex-col shadow-lg">
             <span class="absolute top-2 right-2 bg-[#B82132] text-white text-xs px-2 py-1 rounded-lg">-10%</span>
             <img src="./public/Potage-de-legumes-600x600.jpg.webp" alt="Potage légumes" class="w-full h-32 object-cover">
             <div class="p-3 flex-1 flex flex-col justify-between">
                 <div class="flex justify-between items-center bg-white bg-opacity-50 px-2 py-1 rounded-md">
                     <h3 class="text-[25px] font-bold text-[#B82132]">Potage légumes</h3>
+                    <a href="desktop4.html">
                     <div class="bg-black text-white rounded-full w-6 h-6 flex items-center justify-center cursor-pointer">
                         <span class="text-xs">+</span>
                     </div>
+                </a>
                 </div>
             </div>
         </div>
 
-        <!-- Card 2 -->
+        
         <div class="bg-white rounded-lg overflow-hidden relative h-[242px] flex flex-col shadow-lg">
             <span class="absolute top-2 right-2 bg-[#B82132] text-white text-xs px-2 py-1 rounded-lg">-20%</span>
             <img src="./public/Bisque-de-crevettes-600x600.jpg.webp" alt="Bisque crevette" class="w-full h-32 object-cover">
             <div class="p-3 flex-1 flex flex-col justify-between">
-                <div class="flex justify-between items-center bg-white bg-opacity-80 px-2 py-1 rounded-md">
+                <div class="flex justify-between items-center bg-white bg-opacity-50 px-2 py-1 rounded-md">
                     <h3 class="text-[25px] font-bold text-[#B82132]">Bisque crevette</h3>
                     <div class="bg-black text-white rounded-full w-6 h-6 flex items-center justify-center cursor-pointer">
                         <span class="text-xs">+</span>
@@ -130,7 +129,7 @@
             </div>
         </div>
 
-        <!-- Card 3 -->
+        
         <div class="bg-white rounded-lg overflow-hidden relative h-[242px] flex flex-col shadow-lg">
             <span class="absolute top-2 right-2 bg-[#B82132] text-white text-xs px-2 py-1 rounded-lg">-15%</span>
             <img src="./public/plat2.webp" alt="Langue oiseau" class="w-full h-32 object-cover">
@@ -149,8 +148,8 @@
 
 <!-- Nouvelle Section des Plats -->
 <div class="my-14">
-    <!-- Navigation Menu -->
-    <div class="bg-white rounded-lg mb-8 p-4 flex overflow-x-auto space-x-7">
+   
+    <div class="bg-white rounded-lg mb-8 p-4 flex justify-center overflow-x-auto space-x-7">
         <a href="#" class="text-red-600 font-bold">Soupe</a>
         <a href="#" class="text-gray-800 font-bold">Fruits de mer</a>
         <a href="#" class="text-gray-800 font-bold">Salade</a>
@@ -163,9 +162,9 @@
 
 </div>
 
-<!-- Food Items Grid -->
+
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-    <!-- Item 1 -->
+    
     <div class="bg-white rounded-lg p-6 relative shadow-lg">
         <div class="flex justify-between">
             <div>
@@ -193,7 +192,6 @@
         </button>
     </div>
 
-    <!-- Item 2 -->
     <div class="bg-white rounded-lg p-6 relative shadow-lg">
         <div class="flex justify-between">
             <div>
@@ -221,7 +219,7 @@
         </button>
     </div>
 
-    <!-- Item 3 -->
+   
     <div class="bg-white rounded-lg p-6 relative shadow-lg">
         <div class="flex justify-between">
             <div>
@@ -249,7 +247,6 @@
         </button>
     </div>
 
-    <!-- Item 4 -->
     <div class="bg-white rounded-lg p-6 relative shadow-lg">
         <div class="flex justify-between">
             <div>
@@ -283,15 +280,16 @@
     <div class="flex justify-between items-center mb-6">
         <div class="flex items-center">
         <h2 class="text-2xl font-bold text-black mr-3">Avis Clients</h2>
+        <a href="avis.html">
         <button class="bg-black text-white rounded-full w-8 h-8 flex items-center justify-center">
             <svg src="./public/woman-uses-laptop-office-smiles-good-mood-manager-jacket_283470-8499.avif" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
                 <path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd" />
             </svg>
         </button>
+    </a>
     </div>
     
 
-        <!-- Navigation Arrows -->
         <div class="flex space-x-2">
             <button class="bg-white border border-gray-300 rounded-full w-8 h-8 flex items-center justify-center">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -305,7 +303,7 @@
             </button>
         </div>
     </div>
-    <!-- Testimonials Cards -->
+  
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <!-- Testimonial 1 -->
         <div class="bg-white rounded-lg shadow-lg p-6">
@@ -344,7 +342,7 @@
             </p>
         </div>
 
-        <!-- Testimonial 2 -->
+        
         <div class="bg-white rounded-lg shadow-lg p-6">
             <div class="flex justify-between mb-4">
                 <div class="flex items-center">
@@ -390,7 +388,7 @@
 </div>
 
 <!-- Footer -->
-<footer class="bg-[#ffffff] py-10 px-6 mt-16">
+<footer id="bottom" class="bg-[#ffffff] py-10 px-6 mt-16 rounded-lg">
     <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
         <!-- Section KOOL -->
         <div>
@@ -411,7 +409,7 @@
         <div>
             <h2 class="text-lg font-bold">Liens</h2>
             <ul class="mt-2 space-y-1 text-sm text-gray-700">
-                <li><a href="#">À propos</a></li>
+                <li><a href="desktop9.html">À propos</a></li>
                 <li><a href="#">Événements</a></li>
                 <li><a href="#">Blogs</a></li>
                 <li><a href="#">FAQ</a></li>
@@ -422,12 +420,13 @@
         <div>
             <h2 class="text-lg font-bold">Menu</h2>
             <ul class="mt-2 space-y-1 text-sm text-gray-700">
-                <li><a href="#">Accueil</a></li>
+                <li><a href="Accueil.html">Accueil</a></li>
                 <li><a href="#">Offres</a></li>
-                <li><a href="#">Menus</a></li>
-                <li><a href="#">Réservation</a></li>
+                <li><a href="desktop6.html">Menus</a></li>
+                <li><a href="desktop20.html">Réservation</a></li>
             </ul>
         </div>
+
 
         <!-- Section Contact -->
         <div>
